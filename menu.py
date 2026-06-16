@@ -1,5 +1,7 @@
 import sys
 
+import game
+
 
 def run_menu():
 
@@ -9,7 +11,7 @@ def run_menu():
     # Get user input
     user_input = input("Would you like to play? (Y/N)").upper()
     if user_input == "Y":
-        # Run the game
+        game.run_game()
     else:
         print("Closing application...")
         sys.exit()
