@@ -1,0 +1,31 @@
+# created by virtualenv automatically
+# PyCharm / JetBrains settings
+.idea/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables / secrets
+.env
+.env.*
+
+# Build / packaging files
+build/
+dist/
+*.egg-info/
+
+# Test / coverage files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS files
+.DS_Store
+Thumbs.db
